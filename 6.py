@@ -1,0 +1,5 @@
+# 6. Multiplication Table (For Loop)
+# Uses a for loop to print the multiplication table for a number.
+n = 7
+for i in range(1, 11):
+    print(f"{n} x {i} = {n * i}")
